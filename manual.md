@@ -1,8 +1,8 @@
-### 環境構築とコマンド概要
+### 動作環境とコマンド概要
 
 ```markdown
-# WSL2などUNIX環境で動作します
-PowershellなどWindows環境では動作しません。
+・ WSL2やMacOSなどUNIX環境で動作します
+・ PowershellなどWindows環境では動作しません。
 
 # 使い方
 ./heat [対象のフォルダ名]
