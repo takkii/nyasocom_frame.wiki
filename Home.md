@@ -1,11 +1,16 @@
 ### 環境構築
 
 ```markdown
-# $HOME/任意フォルダ(例:example)
-cd $HOME
-mkdir example
-cd example
-curl https://raw.githubusercontent.com/takkii/nyasocom_frame/main/install.rb > install.rb
-ruby install.rb
-rm install.rb
+# WSL2などUNIX環境で動作します
+PowershellなどWindows環境では動作しません。
+
+# 使い方
+./heat [対象のフォルダ名]
+
+# 生成先パス、ホームフォルダ
+~/[対象のフォルダ名]
 ```
+
+※ .gitを消して生成します。
+
+> Sinatraを書くためのひな形として使えると想います。
