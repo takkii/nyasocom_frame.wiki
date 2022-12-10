@@ -12,7 +12,7 @@ git clone git@github.com:takkii/nyasocom_frame.git
 export PATH="/mnt/c/Users/ユーザ名/nyasocom_frame:$PATH"
 
 # 使い方
-./heat [対象のフォルダ名]
+heat [対象のフォルダ名]
 
 # 生成先パス、ホームフォルダ
 ~/[対象のフォルダ名]
@@ -24,7 +24,7 @@ export PATH="/mnt/c/Users/ユーザ名/nyasocom_frame:$PATH"
 
 ```markdown
 # 自動生成コマンド
-./heat example
+heat example
 
 # 展開先へ移動
 cd
