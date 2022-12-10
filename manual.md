@@ -1,6 +1,7 @@
 ### 動作環境とコマンド概要
 
 ```markdown
+# 動作環境
 ・ WSL2やMacOSなどUNIX環境で動作します
 ・ PowershellなどWindows環境では動作しません。
 
@@ -11,7 +12,7 @@ git clone git@github.com:takkii/nyasocom_frame.git
 # WSL2 (.zshrcに追加)
 export PATH="/mnt/c/Users/ユーザ名/nyasocom_frame:$PATH"
 
-# 使い方
+# コマンド概要
 heat [対象のフォルダ名]
 
 # 生成先パス、ホームフォルダ
@@ -35,4 +36,6 @@ ls
 ```
 
 #### 用途
-※ Sinatraを書くためにひな形として使えると想います。
+※ Sinatraを書くためにひな形として使えます。
+
+_これからRSSアンテナを書きたい人がデフォルトで使うコマンドです_
