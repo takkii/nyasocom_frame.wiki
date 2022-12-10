@@ -2,16 +2,36 @@
 
 ```markdown
 # 動作環境
-・ WSL2やMacOSなどUNIX環境で動作します
-・ PowershellなどWindows環境では動作しません。
+⭕ WSL2やMacOSなどUNIX環境で動作します
+❎ PowershellなどWindows環境では動作しません。
 
 # GitHubからクローン
 cd [Windows側ユーザ名フォルダ内]
 git clone git@github.com:takkii/nyasocom_frame.git
 
-# WSL2 (.zshrcに追加)
+# 例: WSL2 (クローン先PATH、.zshrcに追加)
 export PATH="/mnt/c/Users/ユーザ名/nyasocom_frame:$PATH"
+```
 
+#### v1.0.0
+
+```markdown
+# ライセンス情報
+heat
+
+# バージョン表記
+heat -v
+
+# ひな形自動生成
+heat -s [フォルダ名]
+heat -s example
+
+※ -sはstartの頭文字sを模しています。
+```
+
+#### 初期構成
+
+```markdown
 # コマンド概要
 heat [対象のフォルダ名]
 
@@ -38,4 +58,4 @@ ls
 #### 用途
 ※ Sinatraを書くためにひな形として使えます。
 
-_これからRSSアンテナを書きたい人がデフォルトで使うコマンドです_
+_これからRSSアンテナを書きたい人がデフォルトで使うコマンドになることを想定してます_
