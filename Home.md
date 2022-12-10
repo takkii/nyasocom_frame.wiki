@@ -1,1 +1,1 @@
-Welcome to nyasocom_frame wiki page!
+Welcome to nyasocom_frame [wiki](https://github.com/takkii/nyasocom_frame/wiki/manual) page!
