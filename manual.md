@@ -52,8 +52,13 @@ cd
 
 # にゃそこん初号機フォルダ構成先
 cd example
-ls
+
+bundle update
+
+rackup
 ```
+
+[ローカルホスト](http://localhost:9292)、確認！
 
 #### 用途
 ※ Sinatraを書くためにひな形として使えます。
