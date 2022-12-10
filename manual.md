@@ -4,6 +4,13 @@
 ・ WSL2やMacOSなどUNIX環境で動作します
 ・ PowershellなどWindows環境では動作しません。
 
+# GitHubからホームフォルダにクローン
+cd $HOME
+git clone git@github.com:takkii/nyasocom_frame.git
+
+# WSL2 (.zshrcに追加)
+export PATH="/mnt/c/Users/ユーザ名/nyasocom_frame:$PATH"
+
 # 使い方
 ./heat [対象のフォルダ名]
 
@@ -16,15 +23,6 @@
 #### 使用例
 
 ```markdown
-# ホームフォルダへ移動
-cd $HOME
-
-# GitHubからクローン
-git@github.com:takkii/nyasocom_frame.git
-
-# クローン先
-cd nyasocom_frame
-
 # 自動生成コマンド
 ./heat example
 
