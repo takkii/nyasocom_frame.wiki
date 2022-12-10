@@ -5,8 +5,8 @@
 ・ WSL2やMacOSなどUNIX環境で動作します
 ・ PowershellなどWindows環境では動作しません。
 
-# GitHubからホームフォルダにクローン
-cd $HOME
+# GitHubからクローン
+cd [Windows側ユーザ名フォルダ内]
 git clone git@github.com:takkii/nyasocom_frame.git
 
 # WSL2 (.zshrcに追加)
