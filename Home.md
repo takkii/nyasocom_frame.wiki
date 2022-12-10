@@ -5,7 +5,7 @@
 cd $HOME
 mkdir example
 cd /example
-curl https://raw.githubusercontent.com/takkii/nyasocom_oss/main/install.rb > install.rb
+curl https://raw.githubusercontent.com/takkii/nyasocom_frame/main/install.rb > install.rb
 ruby install.rb
 rm install.rb
 ```
