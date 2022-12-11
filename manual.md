@@ -12,6 +12,8 @@
 
 ### v1.0.1
 
+> gem install nyasocom_frame
+
 ```markdown
 # ライセンス情報
 heat
