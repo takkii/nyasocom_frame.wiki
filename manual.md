@@ -5,7 +5,7 @@
 ⭕ WSL2やMacOSなどUNIX環境で動作します
 ❎ PowershellなどWindows環境では動作しません。
 
-# nyasocom_frameコマンド実行のため、GitHub設定
+# heat newコマンド実行のためのGitHub設定
 ⭕ 公開鍵をGitHubに登録、クローンできます。
 ❎ 公開鍵登録無しのhttpsからはクローンできません。
 ```
