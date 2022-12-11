@@ -93,7 +93,7 @@ bundle update
 rackup
 ```
 
-[ローカルホスト](http://localhost:9292)、要確認！
+[ローカルホスト](http://localhost:9292)、にゃそこん初号機の[設定](https://github.com/takkii/nyasocom_oss/wiki/manual)。
 
 #### 用途
 ※ RubyでWebフレームワークSinatraを書くためにひな形として使えます。RSSアンテナとして初期構成はあります。
