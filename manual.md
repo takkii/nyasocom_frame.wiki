@@ -33,11 +33,19 @@ heat -h
 #### v1.0.0
 
 > GitHubからクローン
+
+```markdown
 cd [Windows側ユーザ名フォルダ内]
 git clone git@github.com:takkii/nyasocom_frame.git
+```
 
 > 例: WSL2 (クローン先PATH、.zshrcに追加)
+
+```markdown
 export PATH="/mnt/c/Users/ユーザ名/nyasocom_frame:$PATH"
+```
+
+> 使い方
 
 ```markdown
 # ライセンス情報
