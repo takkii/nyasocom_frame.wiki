@@ -4,6 +4,10 @@
 # 動作環境
 ⭕ WSL2やMacOSなどUNIX環境で動作します
 ❎ PowershellなどWindows環境では動作しません。
+
+# GitHubの設定
+⭕ 公開鍵をGitHubに登録、クローンできます。
+❎ 公開鍵登録無しのhttpsからはクローンできません。
 ```
 
 ### v1.0.1
