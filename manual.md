@@ -1,21 +1,21 @@
-### 動作環境とコマンド概要
+### 動作環境
 
 ```markdown
 # 動作環境
 ⭕ WSL2やMacOSなどUNIX環境で動作します
 ❎ PowershellなどWindows環境では動作しません。
+```
 
+#### v1.0.0
+
+```markdown
 # GitHubからクローン
 cd [Windows側ユーザ名フォルダ内]
 git clone git@github.com:takkii/nyasocom_frame.git
 
 # 例: WSL2 (クローン先PATH、.zshrcに追加)
 export PATH="/mnt/c/Users/ユーザ名/nyasocom_frame:$PATH"
-```
 
-#### v1.0.0
-
-```markdown
 # ライセンス情報
 heat
 
