@@ -6,6 +6,24 @@
 ❎ PowershellなどWindows環境では動作しません。
 ```
 
+### v1.0.1
+
+```markdown
+# ライセンス情報
+heat
+
+# バージョン表記
+heat -v
+
+# ひな形自動生成
+heat new [フォルダ名]
+heat new example
+※ ~/ 先に指定のフォルダ名で展開されます。
+
+# ヘルプ、ドキュメント
+heat -h
+```
+
 #### v1.0.0
 
 ```markdown
