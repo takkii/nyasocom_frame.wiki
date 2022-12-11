@@ -2,8 +2,9 @@
 
 ```markdown
 # 動作環境
-⭕ WSL2やMacOSなどUNIX環境で動作します
-❎ PowershellなどWindows環境では動作しません。
+☑ Windows 11 Home 
+⭕ PowerShell
+⭕ WSL2
 
 # heat newコマンド実行のためのGitHub設定
 ⭕ 公開鍵をGitHubに登録、クローンできます。
