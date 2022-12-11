@@ -5,7 +5,7 @@
 ⭕ WSL2やMacOSなどUNIX環境で動作します
 ❎ PowershellなどWindows環境では動作しません。
 
-# GitHubの設定
+# nyasocom_frameコマンド実行のため、GitHub設定
 ⭕ 公開鍵をGitHubに登録、クローンできます。
 ❎ 公開鍵登録無しのhttpsからはクローンできません。
 ```
