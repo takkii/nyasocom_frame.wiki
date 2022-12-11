@@ -105,9 +105,9 @@ _これからRSSアンテナを書きたい人がデフォルトで使うコマ�
 
 #### 仕様
 
-- [] テスト、Rspec/Minitestで書く。GitHub Actionのテスト対象にする。
+- [ ] テスト、Rspec/Minitestで書く。GitHub Actionのテスト対象にする。
 
-- [] vscode、デバッグ。挙動の確認。
+- [ ] vscode、デバッグ。挙動の確認。
 
 - [x] RubyGemsに登録。動作チェック。
 
