@@ -31,6 +31,27 @@ heat new example
 heat -h
 ```
 
+#### 使用例 (v1.0.1 ~ )
+
+```markdown
+# 自動生成
+heat new example
+
+# 展開先へ移動(~/)
+cd
+
+# フォルダ構成先
+cd example
+
+# 依存ライブラリ解消
+bundle update
+
+# ローカルサーバ起動
+rackup
+```
+
+[ローカルホスト](http://localhost:9292)、にゃそこん初号機の[設定](https://github.com/takkii/nyasocom_oss/wiki/manual)。
+
 #### v1.0.0
 
 > GitHubからクローン
@@ -74,31 +95,10 @@ heat [対象のフォルダ名]
 
 ※ .gitを消して生成します。
 
-#### 使用例 (v1.0.1 ~ )
-
-```markdown
-# 自動生成
-heat new example
-
-# 展開先へ移動(~/)
-cd
-
-# フォルダ構成先
-cd example
-
-# 依存ライブラリ解消
-bundle update
-
-# ローカルサーバ起動
-rackup
-```
-
-[ローカルホスト](http://localhost:9292)、にゃそこん初号機の[設定](https://github.com/takkii/nyasocom_oss/wiki/manual)。
-
 #### 用途
 ※ RubyでWebフレームワークSinatraを書くためにひな形として使えます。RSSアンテナとして初期構成はあります。
 
-_これからRSSアンテナを書きたい人がデフォルトで使うコマンドになることを想定してます_
+_これからSinatraを書きたい人がRSSアンテナの原型をデフォルトで使うコマンドになることを想定してます_
 
 > 私は、Sinatraで1からWebサイトを作る時にドキュメントを見ながら時間をかけて書きました。
 
