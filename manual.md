@@ -106,7 +106,7 @@ _これからSinatraを書きたい人がRSSアンテナのテンプレートを
 
 #### 仕様
 
-- [ ] テスト、Rspec/Minitestで書く。GitHub Actionのテスト対象にする。
+- [x] テスト、Minitestで書いた。GitHubActionのテスト対象にした。
 
 - [x] vscode、デバッグ。frame.rb、nyasocom_frameプロジェクトの中核にセット。
 
@@ -118,4 +118,4 @@ _これからSinatraを書きたい人がRSSアンテナのテンプレートを
 
 - [x] GitHub sponsorボタンの設置、スポンサーとしてOSS活動を支えてください。
 
-_履歴 : 2022/12/11_
+_履歴 : 2022/12/13_
