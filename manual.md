@@ -108,7 +108,7 @@ _これからSinatraを書きたい人がRSSアンテナのテンプレートを
 
 - [ ] テスト、Rspec/Minitestで書く。GitHub Actionのテスト対象にする。
 
-- [x] vscode、デバッグ。挙動の確認。
+- [x] vscode、デバッグ。frame.rb、nyasocom_frameプロジェクトの中核にセット。
 
 - [x] RubyGemsに登録。動作チェック。
 
