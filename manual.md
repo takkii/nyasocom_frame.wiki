@@ -5,6 +5,10 @@
 ☑ Windows 11 Home 
 ⭕ PowerShell
 ⭕ WSL2
+
+# 必要
+・ git、Windows or MacOS or Linuxカーネル環境
+・ github、公開鍵登録(なるべく)
 ```
 
 ### HEAD(v1.0.3)
