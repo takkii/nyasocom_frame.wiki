@@ -5,13 +5,23 @@
 ☑ Windows 11 Home 
 ⭕ PowerShell
 ⭕ WSL2
+```
 
+### HEAD(v1.0.3)
+
+```markdown
+・ クローン時の条件分岐を追加しました。
+```
+
+#### v1.0.2
+
+```markdown
 # heat newコマンド実行のためのGitHub設定
 ⭕ 公開鍵をGitHubに登録、クローンできます。
 ❎ 公開鍵登録無しのhttpsからはクローンできません。
 ```
 
-### v1.0.1 ~ 
+#### v1.0.1
 
 > gem install nyasocom_frame
 
