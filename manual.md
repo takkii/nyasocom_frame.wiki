@@ -36,6 +36,8 @@
 
 > gem install nyasocom_frame
 
+※ プロジェクトをクローン後、ビルド→インストールします。
+
 ```markdown
 # ライセンス情報
 heat
