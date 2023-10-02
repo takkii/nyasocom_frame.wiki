@@ -18,7 +18,7 @@
 ・ バージョンを上げました。
 ```
 
-### nyasocom_frame : v1.0.4、GitHub HEAD : 2023/10/02
+### nyasocom_frame : 1.0.4、GitHub HEAD : 2023/10/02
 
 ```markdown
 ・ 現在のフォルダ直下にひな形を作成するように変更しました。
