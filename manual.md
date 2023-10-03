@@ -11,7 +11,13 @@
 ・ github、公開鍵登録(なるべく)
 ```
 
-### nyasocom_frame : 1.0.5、GitHub HEAD : 2023/10/02_1~5 4はなし
+### nyasocom_frame : 1.0.5、GitHub HEAD : 2023/10/03
+
+```markdown
+・ 動作不良を解消しました。
+```
+
+#### nyasocom_frame : 1.0.5、GitHub HEAD : 2023/10/02_1~5 4はなし
 
 ```markdown
 ・ テスト構成を変更
