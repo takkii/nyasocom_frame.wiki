@@ -8,7 +8,7 @@
 
 # 必要
 ・ git、Windows or MacOS or Linuxカーネル環境
-・ github、公開鍵登録(なるべく)
+・ github、公開鍵登録
 ```
 
 ### nyasocom_frame : 1.0.5、GitHub HEAD : 2023/10/03 ~_1
