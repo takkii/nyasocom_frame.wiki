@@ -20,11 +20,15 @@ heat
 # バージョン表記
 heat -v
 
-# ひな形自動生成
-heat -s [フォルダ名]
-heat -s example
+# nyasocom生成
+heat init
 
-※ -sはstartの頭文字sを模しています。
+# ひな形自動生成
+heat new [フォルダ名]
+heat new example
+
+# ヘルプ、ドキュメント
+heat -h
 ```
 
 #### 用途
