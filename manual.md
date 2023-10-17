@@ -56,6 +56,8 @@ _これからSinatraを書きたい人がRSSアンテナのテンプレートを
 
 - [x] フォルダの作成場所変更、実行先PATH直下を確認。
 
-- [x] heat initでnyasocom_ossを直下にクローン。(.gitと.githubを消したあと)
+- [x] heat init、.gitフォルダと.githubフォルダを消したあと、nyasocom_ossを直下に複製。
 
-_履歴 : 2023/10/15_
+- [x] heat init、フォルダ構成と処理を変更しました。
+
+_履歴 : 2023/10/17_
