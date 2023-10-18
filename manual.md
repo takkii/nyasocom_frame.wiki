@@ -31,6 +31,43 @@ heat new example
 heat -h
 ```
 
+#### 環境構築、デフォルト
+
+```markdown
+# にゃそこん生成
+heat init
+
+# にゃそこん設置場所
+cd nyasocom_oss
+
+# 依存ライブラリ解消
+bundle update
+
+# localhost:9292にアクセス
+rackup
+```
+
+#### 環境構築、カスタム
+
+```markdown
+# 使い方
+heat new [フォルダ名]
+
+# 仮で進めていく
+heat new example
+
+# フォルダ生成先
+cd example
+
+# 依存ライブラリ解消
+bundle update
+
+# localhost:9292にアクセス
+rackup
+```
+
+※ nyasocom_oss、拡張していくかデフォルトのまま使うかは用途によりけり。
+
 #### 用途
 ※ RubyでWebフレームワークSinatraを書くためにひな形として使えます。RSSアンテナとして初期構成はあります。
 
