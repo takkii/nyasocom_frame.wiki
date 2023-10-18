@@ -66,7 +66,7 @@ bundle update
 rackup
 ```
 
-[ローカルサーバ](http://localhost:9292/)起動時。
+[ローカルサーバ](http://localhost:9292/) : 起動時。
 
 ※ nyasocom_oss、拡張していくかデフォルトのまま使うかは用途によりけり。
 
