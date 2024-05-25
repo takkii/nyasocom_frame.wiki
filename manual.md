@@ -45,6 +45,9 @@ bundle update
 
 # localhost:9292にアクセス
 rackup
+
+# gem build nyasocom_oss.gemspec && gem install nyasocom-*.gem
+nyasocom
 ```
 
 #### 環境構築、カスタム
@@ -66,14 +69,14 @@ bundle update
 rackup
 ```
 
-[ローカルサーバ](http://localhost:9292/) : 起動時。
+[ローカルサーバ](http://localhost:9292/) : rackupなど使用時
 
-※ nyasocom_oss、拡張していくかデフォルトのまま使うかは用途によりけり。
+※ デフォルトでRSSアンテナとして起動します。
 
 #### 用途
 ※ RubyでWebフレームワークSinatraを書くためにひな形として使えます。RSSアンテナとして初期構成はあります。
 
-_これからSinatraを書きたい人がRSSアンテナのテンプレートを初期値で使うことを想定しています_
+_これからSinatraを書きたい人がテンプレートを初期値で使うことを想定しています_
 
 > 私は、Sinatraで1からWebサイトを作る時にドキュメントを見ながら時間をかけて書きました。
 
@@ -99,4 +102,4 @@ _これからSinatraを書きたい人がRSSアンテナのテンプレートを
 
 - [x] heat init、フォルダ構成と処理を変更しました。
 
-_履歴 : 2023/10/17_
+_履歴 : 2024/05/25_
