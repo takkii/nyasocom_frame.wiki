@@ -85,22 +85,18 @@ rackup
 
 #### 仕様
 
-- [x] テスト、Minitestで書いた。GitHubActionのテスト対象にした。
-
-- [x] vscode、デバッグ。frame.rb、nyasocom_frameプロジェクトの中核にセット。
-
-- [x] RubyGemsに登録。動作チェック。
-
-- [x] 初期フォルダの設置場所確認。nyasocom_ossの中身が展開されたことを確認。
-
-- [x] heat newで生成したフォルダが依存ライブラリ解消後、ローカルサーバが起動するかを確認。
-
 - [x] GitHub sponsorボタンの設置、スポンサーとしてOSS活動を支えてください。
 
-- [x] フォルダの作成場所変更、実行先PATH直下を確認。
+- [x] Minitestでテストを書きました。GitHubActionのテスト対象にしました。
 
-- [x] heat init、.gitフォルダと.githubフォルダを消したあと、nyasocom_ossを直下に複製。
+- [x] 初期フォルダの設置場所確認。nyasocom_ossの中身が展開されたことを確認しました。
 
-- [x] heat init、フォルダ構成と処理を変更しました。
+- [x] heat newで生成したフォルダが依存ライブラリ解消後、ローカルサーバが起動するかを確認しました。
+
+- [x] フォルダの作成場所変更、実行先PATH直下を確認しました。
+
+- [x] heat init、.gitフォルダと.githubフォルダを消したあと、nyasocom_ossを直下に複製します。
+
+- [x] vscodeデバッグファイルを消しました。Rubygems → GitHub Packageに登録を変更しました。
 
 _履歴 : 2024/05/26_
