@@ -1,15 +1,17 @@
 ### 動作環境
 
 ```markdown
-# 動作環境
-☑ Windows 11 Home 
-⭕ PowerShell
-⭕ WSL2
+# windows use scoop
+scoop install git
 
-# 必要
-・ git、Windows or MacOS or Linuxカーネル環境
-・ github、公開鍵登録
+# MacOS use homebrew
+brew install git
+
+# Ubuntu use apt
+apt install git
 ```
+
+※ 一例です。どの環境でもgitが必要です。
 
 > 使い方
 
