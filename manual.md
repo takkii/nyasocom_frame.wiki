@@ -25,6 +25,10 @@ heat -v
 # nyasocom生成
 heat init
 
+# nyasocom_pg生成
+heat db postgresql
+heat db --pg
+
 # ひな形自動生成
 heat new [フォルダ名]
 heat new example
@@ -101,4 +105,6 @@ rackup
 
 - [x] vscodeデバッグファイルを消しました。Rubygems → GitHub Packageに登録を変更しました。
 
-_履歴 : 2024/05/26_
+- [x] heat db postgresql/heat db --pgを追加しました。nyasocom_pgを複製します。
+
+_履歴 : 2024/09/09_
