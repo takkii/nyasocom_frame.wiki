@@ -105,6 +105,6 @@ rackup
 
 - [x] vscodeデバッグファイルを消しました。Rubygems → GitHub Packageに登録を変更しました。
 
-- [x] heat db postgresql/heat db --pgを追加しました。nyasocom_pgを複製します。
+- [x] heat db postgresql/heat db --pgを追加しました。[nyasocom_pg](https://github.com/takkii/nyasocom_pg/tree/main/wiki)を複製します。
 
 _履歴 : 2024/09/09_
