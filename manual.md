@@ -25,6 +25,12 @@ heat -v
 # nyasocom生成
 heat init
 
+# nyasocom2生成
+heat two
+
+# nyasocom_sun_pg_win生成
+heat sun
+
 # nyasocom_pg生成
 heat db postgresql
 heat db --pg
@@ -107,4 +113,6 @@ rackup
 
 - [x] heat db postgresql/heat db --pgを追加しました。[nyasocom_pg](https://github.com/takkii/nyasocom_pg/tree/main/wiki)を複製します。
 
-_履歴 : 2024/09/09_
+- [x] nyasocom2, nyasocom_sun_pg_winを生成対象にしました。
+
+_履歴 : 2025/02/11_
