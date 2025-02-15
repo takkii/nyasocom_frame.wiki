@@ -126,4 +126,6 @@ rackup
 
 - [x] nyasocom2, nyasocom_sun_pg_win, nyasocom_appを生成対象にしました。
 
+- [x] nyasocom2, nyasocom_sun_pg_winをフォルダ名を変えて生成可能にしました。
+
 _履歴 : 2025/02/15_
