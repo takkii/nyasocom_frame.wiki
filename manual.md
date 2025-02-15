@@ -13,36 +13,44 @@ apt install git
 
 ※ 一例です。どの環境でもgitが必要です。
 
-> 使い方
+> 使い方(heat -h)
 
 ```markdown
-# ライセンス情報
+# nyasocom Framework information
 heat
 
-# バージョン表記
+# version notation
 heat -v
 
-# nyasocom生成
+# nyasocom_oss project template generated
 heat init
 
-# nyasocom2生成
+# nyasocom2 project template generated
 heat two
 
-# nyasocom_sun_pg_win生成
+# nyasocom_sun_pg_win project template generated
 heat sun
 
-# nyasocom_sun_app生成
+# nyasocom_sun_app project template generated
 heat app
 
-# nyasocom_pg生成
+# template generation for nyasocom_oss
+heat new [Folder_Name]
+heat new example
+
+# template generation for nyasocom2
+heat cook [Folder_Name]
+heat cook example
+
+# template generation for nyasocom_sun_pg_win
+heat create [Folder_Name]
+heat create example
+
+# nyasocom_pg project template generated
 heat db postgresql
 heat db --pg
 
-# ひな形自動生成
-heat new [フォルダ名]
-heat new example
-
-# ヘルプ、ドキュメント
+# HELP
 heat -h
 ```
 
@@ -118,4 +126,4 @@ rackup
 
 - [x] nyasocom2, nyasocom_sun_pg_win, nyasocom_appを生成対象にしました。
 
-_履歴 : 2025/02/12_
+_履歴 : 2025/02/15_
