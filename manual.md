@@ -1,4 +1,4 @@
-### 動作環境
+#### 必須
 
 ```markdown
 # windows use scoop
@@ -11,7 +11,7 @@ brew install git
 apt install git
 ```
 
-※ 一例です。どの環境でもgitが必要です。
+※ どの環境でもgitが必要です。
 
 > 使い方(heat -h)
 
@@ -54,49 +54,7 @@ heat db --pg
 heat -h
 ```
 
-#### 環境構築、例１
-
-```markdown
-# にゃそこん生成
-heat init
-
-# にゃそこん設置場所
-cd nyasocom_oss
-
-# 依存ライブラリ解消
-bundle update
-
-# localhost:9292にアクセス
-rackup
-
-# gem build nyasocom_oss.gemspec && gem install nyasocom-*.gem
-nyasocom
-```
-
-#### 環境構築、例２
-
-```markdown
-# 使い方
-heat new [フォルダ名]
-
-# 仮で進めていく
-heat new example
-
-# フォルダ生成先
-cd example
-
-# 依存ライブラリ解消
-bundle update
-
-# localhost:9292にアクセス
-rackup
-```
-
-[ローカルサーバ](http://localhost:9292/) : rackupなど使用時
-
-※ デフォルトでRSSアンテナとして起動します。
-
-#### 用途
+#### 仕様
 
 - RubyでSinatraを書くためにひな形として使えます。RSSアンテナとして初期構成を複製します。
 
@@ -104,7 +62,7 @@ rackup
 
 - Railsアプリケーションをひな形として使えます。nyasocom2, nyasocom_sun_pg_winを初期構成として複製します。
 
-#### 仕様
+#### 変更履歴
 
 - [x] GitHub sponsorボタンの設置、スポンサーとしてOSS活動を支えてください。
 
