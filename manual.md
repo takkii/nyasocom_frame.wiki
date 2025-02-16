@@ -16,17 +16,17 @@ apt install git
 > 使い方(heat -h)
 
 ```markdown
-# nyasocom Framework information
+# nyasocom framework information
 heat
 
 # version notation
 heat -v
 
 # nyasocom_oss project template generated
-heat init
+heat ichi
 
 # nyasocom2 project template generated
-heat two
+heat ni
 
 # nyasocom_sun_pg_win project template generated
 heat sun
@@ -83,5 +83,7 @@ heat -h
 - [x] nyasocom2, nyasocom_sun_pg_win, nyasocom_appを生成対象にしました。
 
 - [x] nyasocom2, nyasocom_sun_pg_winをフォルダ名を変えて生成可能にしました。
+
+- [x] heatコマンドをリファクタリングしました。壱、弐、参の単語を英文にしました。
 
 _更新 : 2025/02/15_
